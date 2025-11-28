@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Mines</title>
+  </head>
+
+  <body>
+    <h1 id="title">Mines</h1>
+
+    <div id="field">
+      <div class="row" id="row1">
+        <div class="squares" id="square1" onclick="square1click()"></div>
+        <div class="squares" id="square2" onclick="square2click()"></div>
+        <div class="squares" id="square3" onclick="square3click()"></div>
+      </div>
+
+      <div class="row" id="row2">
+        <div class="squares" id="square4" onclick="square4click()"></div>
+        <div class="squares" id="square5" onclick="square5click()"></div>
+        <div class="squares" id="square6" onclick="square6click()"></div>
+      </div>
+      <div class="row" id="row3">
+        <div class="squares" id="square7" onclick="square7click()"></div>
+        <div class="squares" id="square8" onclick="square8click()"></div>
+        <div class="squares" id="square9" onclick="square9click()"></div>
+      </div>
+    </div>
+
+    <h1 id="balance">100$</h1>
+
+    <h2 id="profitAmount">+0$</h2>
+
+    <div id="start" onclick="start()"><h1>Start</h1></div>
+
+    <div id="reset" onclick="reset()"><h1>Cashout</h1></div>
+
+    <input type="number" id="betInput" placeholder="0" />
+
+    <script src="script.js"></script>
+  </body>
+</html>
